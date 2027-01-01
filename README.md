@@ -65,9 +65,8 @@ Esse projeto "testes-automatizados-performance-carga-stress-api-rest_k6" é exec
 mongo --version
 ```
 - Verificar se foi retornada a mesma versão do mongodb instalada anteriormente:
-```
-v5.0.14
-```
+> v5.0.14
+
 - Informar o comando abaixo para iniciar a execução do servidor e gerenciamento de tarefas do mongodb
 ```
 mongod
@@ -90,15 +89,13 @@ mongod
 where xk6
 ```
 Ex.: 
-```
-C:\Users\usuario\go\bin\xk6.exe
-```
+> C:\Users\usuario\go\bin\xk6.exe
+
 - Copiar este diretório até antes do trecho "\xk6.exe"
 
 Ex.: 
-```
-C:\Users\usuario\go\bin
-```
+> C:\Users\usuario\go\bin
+
 - Fechar este gitbash
 - Abrir uma janela do "Explorador de Arquivos"
 - Acessar o diretório copiado anteriormente, procurar e excluir "xk6.exe"
@@ -120,9 +117,7 @@ C:\Users\usuario\go\bin
 k6 version
 ```
 - Verificar se foi retornada a mesma versão do k6 instalada anteriormente:
-```
-k6.exe v0.49.0
-```
+> k6.exe v0.49.0
 - Fechar este gitbash
 
 ### go versão 1.21.6 
@@ -133,9 +128,7 @@ k6.exe v0.49.0
 go version
 ```
 - Verificar se foi retornada a mesma versão do go instalada anteriormente:
-```
-go version go1.21.6
-```
+> go version go1.21.6
 - Fechar este gitbash
 
 ### xk6 versão 0.10.0 
@@ -151,13 +144,12 @@ go install go.k6.io/xk6/cmd/xk6@v0.10.0
 where xk6
 ```
 Ex.: 
-```
-C:\Users\usuario\go\bin\xk6.exe
-```
+> C:\Users\usuario\go\bin\xk6.exe
+
 - Fechar este gitbash
 
 ### Desinstalar completamente Node.js e npm que já foram instalados em algum outro momento 
-- Seguir os passos apresentados nesse link ["Guia Passo a Passo para Remover o Node.js no Windows"](https://cursos.qaxperience.com/pt/blog/guia-passo-a-passo-para-remover-o-node-no-windows)
+- Seguir os passos apresentados neste [link](https://www.google.com/search?q=desinstalar+completamente+nodejs+e+res%C3%ADduos+windows+11+pt-br+sem+programas+terceiros)
   
 ### Node versão 18.12.1
 - Baixar e instalar o [node v18.12.1](https://nodejs.org/dist/v18.12.1/) > node-v18.12.1-x64.msi
@@ -167,17 +159,13 @@ C:\Users\usuario\go\bin\xk6.exe
 node --version
 ```
 - Verificar se foi retornada a mesma versão do node instalada anteriormente:
-```
-v18.12.1
-```
+> v18.12.1
 - Informar o comando abaixo para confirmar se o npm realmente foi instalado
 ```
 npm --version
 ```
 - E verificar se foi retornada essa mesma versão do npm:
-```
-8.19.2
-```
+> 8.19.2
 - Fechar este gitbash 
 
 ---
